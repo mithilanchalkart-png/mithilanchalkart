@@ -1,0 +1,1 @@
+module.exports={content:['./app/**/*.{js,jsx,ts,tsx}','./components/**/*.{js,jsx,ts,tsx}'],theme:{extend:{colors:{brand:'#2874F0',accent:'#FFE500'}}},plugins:[]};
